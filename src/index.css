@@ -4,6 +4,12 @@
 @theme {
   --font-sans: "Inter", sans-serif;
 
+  --text-10: 0.625rem;
+  --text-26: 1.625rem;
+  --text-32: 2rem;
+
+  --radius-14: 14px;
+
   --color-primary: #7f60ee;
 
   --color-text-white: #f4f0ff;
@@ -15,6 +21,7 @@
   --color-surface-1: #f7f7f7;
   --color-surface-2: #f2f2f2;
   --color-surface-primary: #f5f4ff;
+  --color-surface-primary-2: #e1e4f7;
   --color-surface-dark: #070707;
 
   --color-black-100: #010101;
